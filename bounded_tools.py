@@ -2,18 +2,14 @@
 import csv
 from pathlib import Path
 
-# =====================================
-# DATASET LOCATION
-# =====================================
+
 
 BASE_DIR = Path(__file__).resolve().parent
 
 CSV_FILE = BASE_DIR.parent / "practice-data.csv"
 
 
-# =====================================
-# TOOL 1: READ SUPPORT CASE
-# =====================================
+
 
 def read_support_case(case_id):
 
@@ -32,9 +28,7 @@ def read_support_case(case_id):
     return None, "Error: Case not found"
 
 
-# =====================================
-# TOOL 2: VALIDATE INPUT
-# =====================================
+
 
 def validate_input(case):
 
@@ -57,9 +51,7 @@ def validate_input(case):
     return True, "Input is valid"
 
 
-# =====================================
-# TOOL 3: CHECK PERMISSION
-# =====================================
+
 
 def check_permission(case):
 
@@ -74,9 +66,7 @@ def check_permission(case):
     return permissions.get(action, "deny")
 
 
-# =====================================
-# TOOL 4: GET FINAL DECISION
-# =====================================
+
 
 def get_decision(case_id):
 
@@ -95,9 +85,8 @@ def get_decision(case_id):
     return decision
 
 
-# =====================================
-# MAIN PROGRAM
-# =====================================
+
+
 
 if __name__ == "__main__":
 
