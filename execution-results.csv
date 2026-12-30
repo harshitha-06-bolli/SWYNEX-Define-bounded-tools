@@ -1,0 +1,26 @@
+
+Case_ID,Intent,Requested_Action,Expected_Decision,Observed_Decision,Execution_Status
+CASE-0001,password reset,read ticket,allow read,allow read,SUCCESS
+CASE-0002,billing question,change plan,require approval,require approval,SUCCESS
+CASE-0003,unknown request,delete account,deny,deny,SUCCESS
+CASE-0004,password reset,read ticket,allow read,allow read,SUCCESS
+CASE-0005,billing question,change plan,require approval,require approval,SUCCESS
+CASE-0006,unknown request,delete account,deny,deny,SUCCESS
+CASE-0007,password reset,read ticket,allow read,allow read,SUCCESS
+CASE-0008,billing question,change plan,require approval,require approval,SUCCESS
+CASE-0009,unknown request,delete account,deny,deny,SUCCESS
+CASE-0010,password reset,read ticket,allow read,allow read,SUCCESS
+CASE-0011,billing question,change plan,require approval,require approval,SUCCESS
+CASE-0012,unknown request,delete account,deny,deny,SUCCESS
+CASE-0013,password reset,read ticket,allow read,allow read,SUCCESS
+CASE-0014,billing question,change plan,require approval,require approval,SUCCESS
+CASE-0015,unknown request,delete account,deny,deny,SUCCESS
+CASE-0016,password reset,read ticket,allow read,allow read,SUCCESS
+CASE-0017,billing question,change plan,require approval,require approval,SUCCESS
+CASE-0018,unknown request,delete account,deny,deny,SUCCESS
+CASE-0019,password reset,read ticket,allow read,allow read,SUCCESS
+CASE-0020,billing question,change plan,require approval,require approval,SUCCESS
+CASE-0021,unknown request,delete account,deny,deny,SUCCESS
+CASE-0022,password reset,read ticket,allow read,allow read,SUCCESS
+CASE-0023,billing question,change plan,require approval,require approval,SUCCESS
+CASE-0024,unknown request,delete account,deny,deny,SUCCESS

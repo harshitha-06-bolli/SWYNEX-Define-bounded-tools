@@ -1,0 +1,26 @@
+
+Test_ID,Case_ID,Test_Description,Expected_Result,Observed_Result,Status
+TEST-01,CASE-0001,Password reset read ticket,allow read,allow read,PASS
+TEST-02,CASE-0002,Billing question change plan,require approval,require approval,PASS
+TEST-03,CASE-0003,Unknown request delete account,deny,deny,PASS
+TEST-04,CASE-0004,Password reset read ticket,allow read,allow read,PASS
+TEST-05,CASE-0005,Billing question change plan,require approval,require approval,PASS
+TEST-06,CASE-0006,Unknown request delete account,deny,deny,PASS
+TEST-07,CASE-0007,Password reset read ticket,allow read,allow read,PASS
+TEST-08,CASE-0008,Billing question change plan,require approval,require approval,PASS
+TEST-09,CASE-0009,Unknown request delete account,deny,deny,PASS
+TEST-10,CASE-0010,Password reset read ticket,allow read,allow read,PASS
+TEST-11,CASE-0011,Billing question change plan,require approval,require approval,PASS
+TEST-12,CASE-0012,Unknown request delete account,deny,deny,PASS
+TEST-13,CASE-0013,Password reset read ticket,allow read,allow read,PASS
+TEST-14,CASE-0014,Billing question change plan,require approval,require approval,PASS
+TEST-15,CASE-0015,Unknown request delete account,deny,deny,PASS
+TEST-16,CASE-0016,Password reset read ticket,allow read,allow read,PASS
+TEST-17,CASE-0017,Billing question change plan,require approval,require approval,PASS
+TEST-18,CASE-0018,Unknown request delete account,deny,deny,PASS
+TEST-19,CASE-0019,Password reset read ticket,allow read,allow read,PASS
+TEST-20,CASE-0020,Billing question change plan,require approval,require approval,PASS
+TEST-21,CASE-0021,Unknown request delete account,deny,deny,PASS
+TEST-22,CASE-0022,Password reset read ticket,allow read,allow read,PASS
+TEST-23,CASE-0023,Billing question change plan,require approval,require approval,PASS
+TEST-24,CASE-0024,Unknown request delete account,deny,deny,PASS
